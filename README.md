@@ -61,4 +61,4 @@ forohub/
 - `DELETE /topicos/{id}` → Elimina un tópico
 
 ## ✨ Autor
-Creado por **[Tu Nombre]** — Proyecto educativo con Spring Boot.
+Creado por **[KEVIN URREGO JARAMILLO ]** — Proyecto educativo con Spring Boot.
